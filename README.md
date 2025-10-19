@@ -4,7 +4,7 @@ Projeto de automação de testes end-to-end com [Cypress](https://www.cypress.io
 
 ---
 
-## 🔧 Tecnologias utilizadas
+## Tecnologias utilizadas
 
 - Cypress `12.17.4`
 - Cucumber Preprocessor (`@badeball/cypress-cucumber-preprocessor`)
@@ -14,7 +14,7 @@ Projeto de automação de testes end-to-end com [Cypress](https://www.cypress.io
 
 ---
 
-## 📁 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```
 cypress-web-demoqa/
@@ -30,13 +30,12 @@ cypress-web-demoqa/
 
 ---
 
-## 🚀 Como executar o projeto
+## Como executar o projeto
 
 ### 1. Clone o repositório ou extraia o .zip
 
 ```bash
-git clone https://github.com/seu-usuario/cypress-web-demoqa.git
-cd cypress-web-demoqa
+git clone https://github.com/tnunesam/test-cypress-web
 ```
 
 ### 2. Instale as dependências
@@ -51,30 +50,10 @@ npm install
 npx cypress open
 ```
 
-### 4. Para rodar com tags específicas (exemplo com `@form`)
+### 4. Para rodar com tags específicas (exemplo com `@test1`)
 
 ```bash
-npx cypress run --env TAGS='@form'
+npx cypress run --env TAGS='@test1'
 ```
 
----
-
-## ✅ Funcionalidades Automatizadas
-
-| Módulo               | Submenu          | Funcionalidade                                                   |
-|----------------------|------------------|------------------------------------------------------------------|
-| Forms                | Practice Form    | Preenchimento e envio do formulário                              |
-| Alerts & Windows     | Browser Windows  | Abrir nova janela e validar conteúdo                             |
-| Elements             | Web Tables       | CRUD completo de registros, incluindo testes dinâmicos           |
-| Widgets              | Progress Bar     | Interação com barra de progresso (start, stop, reset)            |
-| Interactions         | Sortable         | Ordenação de itens via drag and drop                             |
-
----
-
-## 📄 Licença
-
-Este projeto é open-source e pode ser utilizado para fins educacionais, profissionais ou pessoais. Credite com ⭐ se for útil!
-
----
-
-Desenvolvido com 💻 por [Seu Nome ou GitHub]
+Desenvolvido com 💻 por Thiago Melo Nunes
