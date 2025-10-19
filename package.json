@@ -1,0 +1,12 @@
+{
+  "name": "cypress-web-demoqa",
+  "version": "1.0.0",
+  "devDependencies": {
+    "@4tw/cypress-drag-drop": "^2.1.0",
+    "@badeball/cypress-cucumber-preprocessor": "^15.0.0",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.1.5",
+    "@esbuild-plugins/node-modules-polyfill": "^0.2.1",
+    "cypress": "^12.17.4",
+    "esbuild": "^0.18.11"
+  }
+}
